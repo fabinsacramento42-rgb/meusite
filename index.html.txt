@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Oficial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <h1>Transforme Seu Resultado Agora</h1>
+        <p>Aprenda o método exclusivo que já ajudou milhares de pessoas.</p>
+        <a href="#cta" class="btn">Quero Acessar Agora</a>
+    </header>
+
+    <section class="video-section">
+        <h2>Assista ao Vídeo Explicativo</h2>
+        <div class="video-container">
+            <iframe 
+                src="https://www.youtube.com/embed/XXXXXXXX"
+                title="Vídeo"
+                frameborder="0"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <section class="benefits">
+        <h2>O Que Você Vai Aprender</h2>
+        <div class="benefits-grid">
+            <div class="item">✔ Estratégias passo a passo</div>
+            <div class="item">✔ Resultados rápidos</div>
+            <div class="item">✔ Suporte exclusivo</div>
+            <div class="item">✔ Método testado</div>
+        </div>
+    </section>
+
+    <section id="cta" class="cta">
+        <h2>Pronto
+
